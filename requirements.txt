@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+chromadb
+sentence-transformers
+pytest
+torch
+transformers
+python-multipart
+httpx
